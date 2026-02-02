@@ -1,12 +1,12 @@
 {
-  "name": "@daghis/teamcity-mcp",
+  "name": "@iflow-mcp/daghis_teamcity-mcp",
   "version": "2.1.6",
   "description": "Model Control Protocol server for TeamCity CI/CD integration with AI coding assistants",
   "mcpName": "io.github.Daghis/teamcity",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {
-    "teamcity-mcp": "dist/index.js"
+    "iflow-mcp-daghis-teamcity-mcp": "dist/index.js"
   },
   "engines": {
     "node": ">=20.10.0"
